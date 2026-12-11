@@ -1,4 +1,3 @@
-# Campus-Campus-AI-Automation-system-
 # Smart Campus AI Decision Support and Automation System
 
 ## How to run
